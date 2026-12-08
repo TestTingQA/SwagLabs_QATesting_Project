@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project is a QA testing project for the **Swag Labs** demo application. The project includes manual testing activities and Selenium automation testing to validate key application functionalities.
+This project is a QA testing project for the **Swag Labs** demo application. The project includes manual testing activities and Selenium Automation testing to validate key application functionalities.
 
 ## Testing Performed
 
